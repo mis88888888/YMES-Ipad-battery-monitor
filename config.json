@@ -36,7 +36,7 @@
     { "prefix": "TEA-F31", "label": "F車", "kind": "teacher" },
     { "prefix": "TEA-G31", "label": "G車", "kind": "teacher" },
     { "prefix": "TEA-H31", "label": "H車", "kind": "teacher" },
-    { "prefix": "TEA-I01", "label": "I車", "kind": "teacher" },
+    { "prefix": "TEA-I01", "label": "I車", "kind": "teacher" }
   ],
   "otherLabel": "其他"
 }
