@@ -36,7 +36,8 @@
     { "prefix": "YMES-F", "label": "F車", "kind": "student" },
     { "prefix": "YMES-G", "label": "G車", "kind": "student" },
     { "prefix": "YMES-H", "label": "H車", "kind": "student" },
-    { "prefix": "YMES-I", "label": "I車", "kind": "student" }
+    { "prefix": "YMES-I", "label": "I車", "kind": "student" },
+    { "prefix": "潛能班", "label": "潛能班車", "kind": "student" }
   ],
   "otherLabel": "其他"
 }
