@@ -139,10 +139,14 @@ def iso(t):
 
 def classify(username: str, name: str):
     for key in (username, name):
-        key = (key or "").upper()
+        key = (key or "").strip().upper()
+        if not key:
+            continue
         for prefix, label, kind in CARTS:
-            if re.search(rf"(^|[-_]){re.escape(prefix)}[-_]", key):
-                m = re.search(r"-(\d+)\s*$", key)
+            p = re.escape(prefix)
+            tail = r"(?=[-_]|\d|$)" if re.search(r"[A-Z]$", prefix) else r"(?=[-_]|$)"
+            if re.search(rf"(^|[-_]){p}{tail}", key):
+                m = re.search(r"(?:^|[-_]|[A-Z]+)(\d+)\s*$", key)
                 return prefix, label, kind, (int(m.group(1)) if m else None)
     return "OTHER", OTHER, "other", None
 
